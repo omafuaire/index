@@ -1,0 +1,17 @@
+{
+  "lastSelectedProfileForWorkspace": {
+    "": "local"
+  },
+  "selectedModelsByProfileId": {
+    "local": {
+      "chat": "Gemini 3 Pro Preview",
+      "edit": "Gemini 3 Pro Preview",
+      "apply": "Gemini 3 Pro Preview",
+      "embed": "Transformers.js (Built-In)",
+      "autocomplete": null,
+      "rerank": null,
+      "summarize": null,
+      "subagent": null
+    }
+  }
+}
